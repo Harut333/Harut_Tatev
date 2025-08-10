@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Harut_Tatev/static/css/main.1eea88db.css",
+    "main.js": "/Harut_Tatev/static/js/main.dd35bee3.js",
+    "index.html": "/Harut_Tatev/index.html",
+    "main.1eea88db.css.map": "/Harut_Tatev/static/css/main.1eea88db.css.map",
+    "main.dd35bee3.js.map": "/Harut_Tatev/static/js/main.dd35bee3.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1eea88db.css",
+    "static/js/main.dd35bee3.js"
+  ]
+}
