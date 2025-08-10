@@ -1,0 +1,227 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FAF6F2;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E8C547;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Base styles */
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #FEFCFA;
+  color: #2D2D2D;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif;
+}
+
+/* React Modal overlay styles */
+.ReactModal__Overlay {
+  opacity: 0;
+  transition: opacity 300ms ease-in-out;
+  background-color: rgba(0, 0, 0, 0.6) !important;
+  z-index: 9999;
+}
+
+.ReactModal__Overlay--after-open {
+  opacity: 1;
+}
+
+.ReactModal__Overlay--before-close {
+  opacity: 0;
+}
+
+.ReactModal__Content {
+  transform: scale(0.9);
+  transition: transform 300ms ease-in-out;
+}
+
+.ReactModal__Content--after-open {
+  transform: scale(1);
+}
+
+.ReactModal__Content--before-close {
+  transform: scale(0.9);
+}
+
+/* Swiper custom styles - Enhanced for responsive hero banner */
+.swiper-pagination-bullet {
+  background: rgba(255, 255, 255, 0.4) !important;
+  width: 10px !important;
+  height: 10px !important;
+  margin: 0 4px !important;
+  transition: all 0.3s ease !important;
+}
+
+.swiper-pagination-bullet-active {
+  background: #E8C547 !important;
+  width: 12px !important;
+  height: 12px !important;
+  box-shadow: 0 0 10px rgba(232, 197, 71, 0.5) !important;
+}
+
+/* Mobile-specific pagination adjustments */
+@media (max-width: 768px) {
+  .swiper-pagination-bullet {
+    width: 8px !important;
+    height: 8px !important;
+    margin: 0 3px !important;
+  }
+  
+  .swiper-pagination-bullet-active {
+    width: 10px !important;
+    height: 10px !important;
+  }
+}
+
+/* Ensure images fill container properly and maintain aspect ratio */
+.swiper-slide img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Prevent image blur on transform */
+.swiper-slide {
+  backface-visibility: hidden;
+  transform: translateZ(0);
+}
+
+/* Smooth navigation button interactions */
+.swiper-button-prev-custom,
+.swiper-button-next-custom {
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.swiper-button-prev-custom:hover,
+.swiper-button-next-custom:hover {
+  transform: translateY(-50%) scale(1.05);
+}
+
+.swiper-button-prev-custom:active,
+.swiper-button-next-custom:active {
+  transform: translateY(-50%) scale(0.95);
+}
+
+/* Ensure proper mobile touch targets */
+@media (max-width: 768px) {
+  .swiper-button-prev-custom,
+  .swiper-button-next-custom {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+
+/* Hero section full width */
+.hero-section {
+  position: relative;
+}
+
+@media (max-width: 768px) {
+  .hero-section {
+    width: 100vw;
+    margin-left: calc(-50vw + 50%);
+    left: 0;
+    right: 0;
+  }
+}
+
+/* Hero banner responsive images */
+.hero-swiper .swiper-slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 20%;
+  transition: object-position 0.3s ease;
+  min-width: 100%;
+  min-height: 100%;
+}
+
+/* Mobile devices - focus more on faces/upper body and ensure full coverage */
+@media (max-width: 768px) {
+  .hero-swiper .swiper-slide img {
+    object-position: center 15%;
+    width: 100%;
+    min-width: 100%;
+  }
+  
+  .hero-swiper .swiper-slide {
+    width: 100% !important;
+    overflow: hidden;
+  }
+  
+  .hero-swiper {
+    width: 100% !important;
+  }
+}
+
+/* Tablets - balanced positioning */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .hero-swiper .swiper-slide img {
+    object-position: center 18%;
+  }
+}
+
+/* Desktop - better overall composition */
+@media (min-width: 1025px) {
+  .hero-swiper .swiper-slide img {
+    object-position: center 20%;
+  }
+}
+
+/* Specific adjustments for cropped images */
+.hero-swiper .swiper-slide img[src*="cropped"] {
+  object-position: center 10%;
+}
+
+@media (max-width: 768px) {
+  .hero-swiper .swiper-slide img[src*="cropped"] {
+    object-position: center 8%;
+  }
+}
+
+/* Specific adjustments for the main couple photo */
+.hero-swiper .swiper-slide img[src*="1F5A3417"] {
+  object-position: center 25%;
+}
+
+@media (max-width: 768px) {
+  .hero-swiper .swiper-slide img[src*="1F5A3417"] {
+    object-position: center 20%;
+  }
+}
+
+/* Animation utilities */
+.animate-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease-out;
+}
+
+.animate-on-scroll.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

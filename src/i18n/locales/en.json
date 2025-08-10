@@ -1,0 +1,257 @@
+{
+  "hero": {
+    "coupleNames": "Tatev & Harut",
+    "gettingMarried": "We're Getting Married",
+    "weddingDate": "October 10, 2025",
+    "location": "Yerevan, Armenia",
+    "rsvpButton": "RSVP Now",
+    "scrollDown": "Scroll Down"
+  },
+  "navigation": {
+    "gallery": "Gallery",
+    "timeline": "Timeline",
+    "locations": "Locations",
+    "dressCode": "Dress Code",
+    "guidelines": "Guidelines",
+    "rsvp": "RSVP"
+  },
+  "rsvp": {
+    "title": "RSVP",
+    "subtitle": "Please let us know if you'll be joining us for our special day. We can't wait to celebrate with you!",
+    "form": {
+      "name": {
+        "label": "Full Name *",
+        "placeholder": "Enter your full name"
+      },
+      "email": {
+        "label": "Email Address *",
+        "placeholder": "Enter your email address"
+      },
+      "attendance": {
+        "label": "Will you attend?",
+        "yes": "Yes, I'll be there! 🎉",
+        "no": "Sorry, I can't make it 😔"
+      },
+      "guests": {
+        "label": "Number of Guests *",
+        "options": {
+          "justMe": "Just me",
+          "two": "2 people",
+          "three": "3 people",
+          "four": "4 people",
+          "fivePlus": "5+ people"
+        }
+      },
+      "dietary": {
+        "label": "Dietary Restrictions or Allergies",
+        "placeholder": "Please let us know about any dietary needs"
+      },
+      "songs": {
+        "label": "Song Requests",
+        "placeholder": "Any songs you'd love to hear at our reception?"
+      },
+      "message": {
+        "label": "Message for the Couple",
+        "placeholder": "Share your well wishes, memories, or excitement with us..."
+      },
+      "submit": "Send RSVP",
+      "submitting": "Sending...",
+      "errors": {
+        "nameRequired": "Name is required",
+        "emailRequired": "Email is required",
+        "emailInvalid": "Please enter a valid email address",
+        "guestsRequired": "Please specify number of guests"
+      },
+      "success": {
+        "title": "RSVP Sent Successfully!",
+        "message": "Thank you for your RSVP! We're so excited to celebrate with you on our special day."
+      },
+      "error": {
+        "title": "Oops! Something went wrong",
+        "message": "Please try again or contact us directly if the problem persists."
+      }
+    },
+    "deadline": {
+      "title": "RSVP Deadline",
+      "message": "Please respond by August 1, 2025 to help us with final preparations",
+      "note": "Can't make the deadline? No worries - just give us a call and we'll sort it out together!"
+    }
+  },
+  "timeline": {
+    "title": "Wedding Timeline",
+    "subtitle": "Here's what to expect on our special day",
+    "ceremony": {
+      "time": "4:00 PM",
+      "title": "Wedding Ceremony",
+      "description": "Join us as we exchange vows in an intimate ceremony surrounded by our loved ones."
+    },
+    "cocktails": {
+      "time": "5:30 PM",
+      "title": "Cocktail Hour",
+      "description": "Enjoy drinks and appetizers while we take photos with family and friends."
+    },
+    "reception": {
+      "time": "7:00 PM",
+      "title": "Reception & Dinner",
+      "description": "Celebrate with us with dinner, dancing, and unforgettable memories."
+    },
+    "dancing": {
+      "time": "9:00 PM",
+      "title": "Dancing & Celebration",
+      "description": "Let's dance the night away and celebrate our new beginning together."
+    }
+  },
+  "dressCode": {
+    "title": "Dress Code",
+    "subtitle": "We kindly request garden party attire. Click below for style inspiration and color suggestions.",
+    "women": {
+      "title": "For Women",
+      "suggestions": [
+        "Elegant dresses in soft, romantic colors",
+        "Midi or maxi length preferred",
+        "Avoid white, ivory, or cream colors",
+        "Comfortable shoes for dancing"
+      ]
+    },
+    "men": {
+      "title": "For Men",
+      "suggestions": [
+        "Formal suits or dress shirts with slacks",
+        "Ties or bow ties encouraged",
+        "Dark or neutral colors preferred",
+        "Dress shoes recommended"
+      ]
+    }
+  },
+  "locations": {
+    "title": "Venue Locations",
+    "subtitle": "Click on any location marker to view the map and get directions",
+    "viewOnMap": "View on Map",
+    "ceremony": {
+      "title": "Wedding Ceremony",
+      "venue": "St. Gregory Cathedral",
+      "address": "St. Sarkis Cathedral, 15 Saryan Street, Yerevan 0002, Armenia",
+      "description": "Beautiful historic cathedral where we will exchange our vows",
+      "time": "4:00 PM"
+    },
+    "reception": {
+      "title": "Reception Venue",
+      "venue": "Armenia Marriott Hotel",
+      "address": "Tufenkian Heritage Hotel, 48 Hanrapetutyan Street, Yerevan 0010, Armenia",
+      "description": "Elegant hotel ballroom for dinner and dancing celebration",
+      "time": "7:00 PM"
+    },
+    "hotel": {
+      "title": "Hotel Accommodation",
+      "address": "Armenia Marriott Hotel, 1 Amiryan Street, Yerevan 0010, Armenia",
+      "description": "Recommended hotel for out-of-town guests",
+      "time": "All Day"
+    },
+    "parking": {
+      "title": "Parking Area", 
+      "address": "Republic Square Underground Parking, Yerevan 0010, Armenia",
+      "description": "Convenient parking location near both venues",
+      "time": "Available"
+    },
+    "transportation": {
+      "title": "Transportation & Directions",
+      "fromAirport": {
+        "title": "From Airport",
+        "description": "Zvartnots International Airport is approximately 12km from the venues. Taxi ride takes about 20-30 minutes depending on traffic."
+      },
+      "publicTransport": {
+        "title": "Public Transport",
+        "description": "Metro and bus services are available. The Republic Square metro station is within walking distance of both venues."
+      }
+    },
+    "getDirections": "Get Directions"
+  },
+  "guidelines": {
+    "title": "Wedding Guidelines",
+    "subtitle": "A few gentle reminders to help make our day perfect",
+    "unplugged": {
+      "title": "Unplugged Ceremony",
+      "description": "We kindly ask that you put away cameras and phones during the ceremony so everyone can be fully present."
+    },
+    "arrival": {
+      "title": "Arrival Time",
+      "description": "Please arrive 15-20 minutes before the ceremony begins to allow time for seating."
+    },
+    "gifts": {
+      "title": "Gifts",
+      "description": "Your presence is the only present we need! If you wish to give a gift, monetary contributions are greatly appreciated."
+    },
+    "children": {
+      "title": "Children",
+      "description": "We love your little ones, but we've decided to have an adults-only celebration."
+    }
+  },
+  "gallery": {
+    "title": "Our Story",
+    "subtitle": "A glimpse into our journey together",
+    "captions": {
+      "firstDate": "Our First Date",
+      "proposal": "The Proposal", 
+      "engagement": "Engagement Party"
+    },
+    "quote": "Being deeply loved by someone gives you strength, while loving someone deeply gives you courage.",
+    "quoteAuthor": "Lao Tzu"
+  },
+  "footer": {
+    "madeWith": "Made with",
+    "love": "love",
+    "forOurWedding": "for our wedding"
+  },
+  "common": {
+    "loading": "Loading...",
+    "close": "Close",
+    "viewMore": "View More",
+    "backToTop": "Back to Top"
+  },
+  "rules": {
+    "title": "Celebration Guidelines",
+    "subtitle": "To ensure everyone has a wonderful time, please keep these gentle reminders in mind",
+    "punctuality": {
+      "title": "Punctuality",
+      "description": "Please arrive 15 minutes before the ceremony begins at 3:00 PM"
+    },
+    "photography": {
+      "title": "Photography",
+      "description": "Unplugged ceremony - please keep phones and cameras away during vows"
+    },
+    "adultsOnly": {
+      "title": "Adults Only",
+      "description": "We love your little ones, but this is an adults-only celebration"
+    },
+    "gifts": {
+      "title": "Gifts",
+      "description": "Your presence is our present! If you wish to give, a card box will be available"
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "For any questions, please contact our wedding coordinator at +374-XX-XXX-XXX",
+      "questionTitle": "Questions or Concerns?",
+      "questionMessage": "If you have any questions about the wedding day, need special accommodations, or want to share song requests, please don't hesitate to reach out.",
+      "callButton": "Call Wedding Coordinator",
+      "emailButton": "Email Us"
+    },
+    "dietary": {
+      "title": "Dietary Needs",
+      "description": "Please inform us of any dietary restrictions when you RSVP"
+    },
+    "music": {
+      "title": "Music Requests",
+      "description": "Share your favorite songs with us - we'll try to include them in our playlist"
+    },
+    "celebration": {
+      "title": "Celebration",
+      "description": "Come ready to dance, laugh, and celebrate love with us all night long"
+    },
+    "thankYou": {
+      "title": "Thank You for Celebrating With Us",
+      "message": "Your presence on our special day means the world to us. We can't wait to share this joyful moment with all our beloved family and friends. Let's create beautiful memories together!",
+      "quote": "\"The best thing to hold onto in life is each other.\"",
+      "quoteAuthor": "— Audrey Hepburn"
+    }
+  }
+}
